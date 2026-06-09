@@ -1,0 +1,11 @@
+# local backups
+*.bak.*
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.tmp
+
+# generated caches
+__pycache__/
+.pytest_cache/
