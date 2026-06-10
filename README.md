@@ -266,4 +266,4 @@ Darwin 最终评估分：`90.8 / 100`
 
 ## License
 
-待定。
+- [License](https://github.com/zhlmi/five-dimension-prompt-engine/blob/main/LICENSE)L
