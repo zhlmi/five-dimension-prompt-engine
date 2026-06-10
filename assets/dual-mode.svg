@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="双模式工作流">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa4b2"/></marker>
+  <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/></marker>
+</defs>
+
+<style>
+  .bg { fill: #fbfaf7; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 800; fill: #1f2933; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #667085; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #25313f; }
+  .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #667085; }
+  .tiny { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #667085; }
+  .box { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1.5; rx: 16; }
+  .boxWarm { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; rx: 16; }
+  .boxBlue { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; rx: 16; }
+  .boxGreen { fill: #ecfdf5; stroke: #86efac; stroke-width: 1.5; rx: 16; }
+  .boxRed { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.5; rx: 16; }
+  .line { stroke: #9aa4b2; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  .lineStrong { stroke: #f97316; stroke-width: 2.5; fill: none; marker-end: url(#arrowOrange); }
+  .pill { fill: #1f2933; rx: 18; }
+  .pillText { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: white; }
+</style>
+
+<rect class="bg" width="1000" height="560"/>
+<text class="title" x="40" y="48">双模式工作流</text>
+<text class="subtitle" x="40" y="74">增强模式生成 Prompt；评估模式诊断并改进 Prompt</text>
+<rect class="boxBlue" x="70" y="115" width="380" height="360" rx="20"/><text class="label" x="95" y="150">增强模式：需求 → Prompt</text>
+<rect class="box" x="125" y="157" width="270" height="42" rx="12"/><text class="small" x="155" y="183">用户提出任务需求</text>
+<rect class="box" x="125" y="217" width="270" height="42" rx="12"/><text class="small" x="155" y="243">五维扫描</text>
+<rect class="box" x="125" y="277" width="270" height="42" rx="12"/><text class="small" x="155" y="303">🔴 CHECKPOINT</text>
+<rect class="box" x="125" y="337" width="270" height="42" rx="12"/><text class="small" x="155" y="363">增强 Prompt</text>
+<rect class="box" x="125" y="397" width="270" height="42" rx="12"/><text class="small" x="155" y="423">增强决策说明</text>
+<path class="line" d="M 260 203 L 260 211"/>
+<path class="line" d="M 260 263 L 260 271"/>
+<path class="line" d="M 260 323 L 260 331"/>
+<path class="line" d="M 260 383 L 260 391"/>
+<rect class="boxWarm" x="550" y="115" width="380" height="360" rx="20"/><text class="label" x="575" y="150">评估模式：Prompt → 改进</text>
+<rect class="box" x="605" y="157" width="270" height="42" rx="12"/><text class="small" x="635" y="183">用户给出已有 Prompt / 输出</text>
+<rect class="box" x="605" y="217" width="270" height="42" rx="12"/><text class="small" x="635" y="243">逐维度缺陷清单</text>
+<rect class="box" x="605" y="277" width="270" height="42" rx="12"/><text class="small" x="635" y="303">倒扣制评分</text>
+<rect class="box" x="605" y="337" width="270" height="42" rx="12"/><text class="small" x="635" y="363">雷达图 + 短板诊断</text>
+<rect class="box" x="605" y="397" width="270" height="42" rx="12"/><text class="small" x="635" y="423">改进路线图 / 补完版</text>
+<path class="line" d="M 740 203 L 740 211"/>
+<path class="line" d="M 740 263 L 740 271"/>
+<path class="line" d="M 740 323 L 740 331"/>
+<path class="line" d="M 740 383 L 740 391"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-label="五维框架图">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa4b2"/></marker>
+  <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/></marker>
+</defs>
+
+<style>
+  .bg { fill: #fbfaf7; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 800; fill: #1f2933; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #667085; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #25313f; }
+  .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #667085; }
+  .tiny { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #667085; }
+  .box { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1.5; rx: 16; }
+  .boxWarm { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; rx: 16; }
+  .boxBlue { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; rx: 16; }
+  .boxGreen { fill: #ecfdf5; stroke: #86efac; stroke-width: 1.5; rx: 16; }
+  .boxRed { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.5; rx: 16; }
+  .line { stroke: #9aa4b2; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  .lineStrong { stroke: #f97316; stroke-width: 2.5; fill: none; marker-end: url(#arrowOrange); }
+  .pill { fill: #1f2933; rx: 18; }
+  .pillText { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: white; }
+</style>
+
+<rect class="bg" width="1000" height="620"/>
+<text class="title" x="40" y="48">五维框架图</text>
+<text class="subtitle" x="40" y="74">用五个角度补全普通 Prompt 最容易漏掉的东西</text>
+<polygon points="500,140 662,278 600,470 400,470 338,278" fill="#fff7ed" stroke="#f97316" stroke-width="3"/>
+<circle cx="500" cy="330" r="78" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/><text class="label" x="444" y="323">五维扫描</text><text class="small" x="437" y="350">Prompt 增强核心</text>
+<circle cx="500" cy="140" r="58" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text class="label" text-anchor="middle" x="500" y="136">视角完备性</text><text class="tiny" text-anchor="middle" x="500" y="158">谁会用？谁受影响？</text>
+<path class="line" d="M 500 330 L 500 140"/>
+<circle cx="662" cy="278" r="58" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text class="label" text-anchor="middle" x="662" y="274">隐含诉求</text><text class="tiny" text-anchor="middle" x="662" y="296">用户真正想达成什么？</text>
+<path class="line" d="M 500 330 L 662 278"/>
+<circle cx="600" cy="470" r="58" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text class="label" text-anchor="middle" x="600" y="466">辩证深度</text><text class="tiny" text-anchor="middle" x="600" y="488">冲突和取舍是什么？</text>
+<path class="line" d="M 500 330 L 600 470"/>
+<circle cx="400" cy="470" r="58" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text class="label" text-anchor="middle" x="400" y="466">落地实操</text><text class="tiny" text-anchor="middle" x="400" y="488">怎么执行、怎么验收？</text>
+<path class="line" d="M 500 330 L 400 470"/>
+<circle cx="338" cy="278" r="58" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text class="label" text-anchor="middle" x="338" y="274">可解释性</text><text class="tiny" text-anchor="middle" x="338" y="296">依据、边界、失效条件</text>
+<path class="line" d="M 500 330 L 338 278"/>
+</svg>

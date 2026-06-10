@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-label="触发决策图">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa4b2"/></marker>
+  <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/></marker>
+</defs>
+
+<style>
+  .bg { fill: #fbfaf7; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 800; fill: #1f2933; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #667085; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #25313f; }
+  .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #667085; }
+  .tiny { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #667085; }
+  .box { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1.5; rx: 16; }
+  .boxWarm { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; rx: 16; }
+  .boxBlue { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; rx: 16; }
+  .boxGreen { fill: #ecfdf5; stroke: #86efac; stroke-width: 1.5; rx: 16; }
+  .boxRed { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.5; rx: 16; }
+  .line { stroke: #9aa4b2; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  .lineStrong { stroke: #f97316; stroke-width: 2.5; fill: none; marker-end: url(#arrowOrange); }
+  .pill { fill: #1f2933; rx: 18; }
+  .pillText { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: white; }
+</style>
+
+<rect class="bg" width="1000" height="620"/>
+<text class="title" x="40" y="48">触发决策图</text>
+<text class="subtitle" x="40" y="74">什么时候该用五维提示词引擎，什么时候别打扰用户</text>
+<rect class="boxBlue" x="410" y="105" width="260" height="70" rx="16"/><text class="label" x="434" y="147">用户明确说五维 / 增强 / 评估 Prompt？</text>
+<rect class="boxWarm" x="410" y="225" width="260" height="70" rx="16"/><text class="label" x="434" y="267">命中强触发场景？</text>
+<rect class="boxRed" x="410" y="345" width="260" height="70" rx="16"/><text class="label" x="434" y="387">是否聊天 / 陪伴 / 简单问答？</text>
+<rect class="box" x="410" y="465" width="260" height="70" rx="16"/><text class="label" x="434" y="507">边界判断 4 问 ≥ 2 个是？</text>
+<rect class="boxGreen" x="745" y="105" width="170" height="70" rx="16"/><text class="label" x="792" y="147">触发</text>
+<rect class="boxGreen" x="745" y="225" width="170" height="70" rx="16"/><text class="label" x="792" y="267">触发</text>
+<rect class="boxRed" x="745" y="345" width="170" height="70" rx="16"/><text class="label" x="788" y="387">不触发</text>
+<rect class="boxGreen" x="745" y="465" width="170" height="70" rx="16"/><text class="label" x="792" y="507">触发</text>
+<rect class="boxRed" x="95" y="465" width="170" height="70" rx="16"/><text class="label" x="138" y="507">不触发</text>
+<path class="lineStrong" d="M 670 140 L 735 140"/><text class="tiny" x="690" y="130">是</text>
+<path class="lineStrong" d="M 670 260 L 735 260"/><text class="tiny" x="690" y="250">是</text>
+<path class="lineStrong" d="M 670 380 L 735 380"/><text class="tiny" x="690" y="370">是</text>
+<path class="lineStrong" d="M 670 500 L 735 500"/><text class="tiny" x="690" y="490">是</text>
+<path class="line" d="M 540 175 L 540 218"/><text class="tiny" x="552" y="202">否</text>
+<path class="line" d="M 540 295 L 540 338"/><text class="tiny" x="552" y="322">否</text>
+<path class="line" d="M 540 415 L 540 458"/><text class="tiny" x="552" y="442">否</text>
+<path class="line" d="M 410 500 L 275 500"/><text class="tiny" x="330" y="490">否</text>
+<text class="small" x="70" y="585">强触发：AI 生图/视频、代码/网站、报表、深度研究、工作方案、影视创作、Prompt 工程</text></svg>

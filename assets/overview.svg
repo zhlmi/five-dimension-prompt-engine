@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="五维提示词引擎 · 总览流程">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa4b2"/></marker>
+  <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/></marker>
+</defs>
+
+<style>
+  .bg { fill: #fbfaf7; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 800; fill: #1f2933; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #667085; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #25313f; }
+  .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #667085; }
+  .tiny { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #667085; }
+  .box { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1.5; rx: 16; }
+  .boxWarm { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; rx: 16; }
+  .boxBlue { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; rx: 16; }
+  .boxGreen { fill: #ecfdf5; stroke: #86efac; stroke-width: 1.5; rx: 16; }
+  .boxRed { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.5; rx: 16; }
+  .line { stroke: #9aa4b2; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  .lineStrong { stroke: #f97316; stroke-width: 2.5; fill: none; marker-end: url(#arrowOrange); }
+  .pill { fill: #1f2933; rx: 18; }
+  .pillText { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: white; }
+</style>
+
+<rect class="bg" width="1000" height="340"/>
+<text class="title" x="40" y="48">五维提示词引擎 · 总览流程</text>
+<text class="subtitle" x="40" y="74">把普通人的一句话需求，变成可执行的高质量 Prompt</text>
+<rect class="box" x="40" y="120" width="160" height="110" rx="16"/>
+<text class="label" x="58" y="152">用户一句话需求</text>
+<text class="small" x="58" y="178">模糊、口语化</text>
+<text class="small" x="58" y="196">不知道怎么写 Prompt</text><path class="lineStrong" d="M 200 175 L 218 175"/>
+<rect class="boxBlue" x="230" y="120" width="160" height="110" rx="16"/>
+<text class="label" x="248" y="152">触发判断</text>
+<text class="small" x="248" y="178">强触发 / 弱触发</text>
+<text class="small" x="248" y="196">禁止触发 / 回退</text><path class="lineStrong" d="M 390 175 L 408 175"/>
+<rect class="box" x="420" y="120" width="160" height="110" rx="16"/>
+<text class="label" x="438" y="152">五维扫描</text>
+<text class="small" x="438" y="178">视角、隐含诉求</text>
+<text class="small" x="438" y="196">辩证、落地、解释</text><path class="lineStrong" d="M 580 175 L 598 175"/>
+<rect class="boxRed" x="610" y="120" width="160" height="110" rx="16"/>
+<text class="label" x="628" y="152">🔴 CHECKPOINT</text>
+<text class="small" x="628" y="178">只问 2-3 个选择</text>
+<text class="small" x="628" y="196">等用户确认</text><path class="lineStrong" d="M 770 175 L 788 175"/>
+<rect class="boxGreen" x="800" y="120" width="160" height="110" rx="16"/>
+<text class="label" x="818" y="152">增强 Prompt</text>
+<text class="small" x="818" y="178">可复制、可迁移</text>
+<text class="small" x="818" y="196">可交给其他 AI</text><rect class="pill" x="347" y="270" width="306" height="36" rx="18"/><text class="pillText" x="370" y="293">核心原则：Prompt 是产品，不自动执行任务</text>
+</svg>

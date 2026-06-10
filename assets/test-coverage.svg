@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="测试覆盖矩阵">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa4b2"/></marker>
+  <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/></marker>
+</defs>
+
+<style>
+  .bg { fill: #fbfaf7; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 800; fill: #1f2933; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #667085; }
+  .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #25313f; }
+  .small { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #667085; }
+  .tiny { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #667085; }
+  .box { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1.5; rx: 16; }
+  .boxWarm { fill: #fff7ed; stroke: #fdba74; stroke-width: 1.5; rx: 16; }
+  .boxBlue { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; rx: 16; }
+  .boxGreen { fill: #ecfdf5; stroke: #86efac; stroke-width: 1.5; rx: 16; }
+  .boxRed { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.5; rx: 16; }
+  .line { stroke: #9aa4b2; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  .lineStrong { stroke: #f97316; stroke-width: 2.5; fill: none; marker-end: url(#arrowOrange); }
+  .pill { fill: #1f2933; rx: 18; }
+  .pillText { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: white; }
+</style>
+
+<rect class="bg" width="1000" height="560"/>
+<text class="title" x="40" y="48">测试覆盖矩阵</text>
+<text class="subtitle" x="40" y="74">v0.3.8 开源前已跑过的代表场景</text>
+<rect class="box" x="70" y="120" width="250" height="86" rx="16"/>
+<text class="label" x="92" y="154">✅ AI 生图 Prompt</text><text class="small" x="92" y="180">赛博朋克上海 / 即梦</text>
+<rect class="box" x="370" y="120" width="250" height="86" rx="16"/>
+<text class="label" x="392" y="154">✅ AI 视频 Prompt</text><text class="small" x="392" y="180">沙漠未来城市 / 可灵</text>
+<rect class="box" x="670" y="120" width="250" height="86" rx="16"/>
+<text class="label" x="692" y="154">✅ 短视频文案 Prompt</text><text class="small" x="692" y="180">爆款策划 / 护肤品种草</text>
+<rect class="box" x="70" y="240" width="250" height="86" rx="16"/>
+<text class="label" x="92" y="274">✅ 网站开发 Prompt</text><text class="small" x="92" y="300">个人作品集网站</text>
+<rect class="box" x="370" y="240" width="250" height="86" rx="16"/>
+<text class="label" x="392" y="274">✅ 销售数据分析</text><text class="small" x="392" y="300">PPT 汇报 + 评估修订</text>
+<rect class="box" x="670" y="240" width="250" height="86" rx="16"/>
+<text class="label" x="692" y="274">✅ 健康规划 Prompt</text><text class="small" x="692" y="300">三个月减脂计划</text>
+<rect class="box" x="70" y="360" width="250" height="86" rx="16"/>
+<text class="label" x="92" y="394">✅ 小说创作 Prompt</text><text class="small" x="92" y="420">爽文 / 修仙权谋连载</text>
+<rect class="box" x="370" y="360" width="250" height="86" rx="16"/>
+<text class="label" x="392" y="394">✅ 招聘方案 Prompt</text><text class="small" x="392" y="420">摄影剪辑助理招聘</text>
+<rect class="box" x="670" y="360" width="250" height="86" rx="16"/>
+<text class="label" x="692" y="394">✅ 生活规划 Prompt</text><text class="small" x="692" y="420">杭州周末旅行</text>
+<rect class="pill" x="320" y="500" width="360" height="36" rx="18"/><text class="pillText" x="348" y="523">结论：普通人高频 Prompt 场景已基本覆盖</text>
+</svg>
